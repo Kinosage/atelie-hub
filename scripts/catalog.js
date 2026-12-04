@@ -102,13 +102,13 @@ export const CATALOG = [
     ]
   },
   {
-    id: "diablo-tooltip",
+    id: "arpg-item-tooltips",
     icon: "fa-solid fa-gem",
     color: "#d08a2c",
-    blurb: "HUB.Blurb.diablo-tooltip",
+    blurb: "HUB.Blurb.arpg-item-tooltips",
     actions: [
-      { id: "rarity", label: "HUB.Act.diablo-tooltip.rarity", icon: "fa-solid fa-gem", gm: true, main: true, run: call(a => a.openConfig()) },
-      { id: "sets", label: "HUB.Act.diablo-tooltip.sets", icon: "fa-solid fa-layer-group", gm: true, run: call(a => a.openSets()) }
+      { id: "rarity", label: "HUB.Act.arpg-item-tooltips.rarity", icon: "fa-solid fa-gem", gm: true, main: true, run: call(a => a.openConfig()) },
+      { id: "sets", label: "HUB.Act.arpg-item-tooltips.sets", icon: "fa-solid fa-layer-group", gm: true, run: call(a => a.openSets()) }
     ]
   }
 ];

@@ -97,7 +97,7 @@
       "second-screen": "Painel do mestre, saída para a TV da mesa e painel do jogador.",
       "gm-request-roll": "O mestre pede um teste (perícia, resistência, percepção ou atributo) a um ou mais jogadores, que rolam pela tela do próprio sistema.",
       "scene-player-visibility": "Escolha quais jogadores veem cada cena: quadro com todas as cenas, grupos de jogadores e um cartão de local revelado.",
-      "diablo-tooltip": "Dicas de itens no estilo ARPG: raridades, elementos, auras e conjuntos."
+      "arpg-item-tooltips": "Dicas de itens no estilo ARPG: raridades, elementos, auras e conjuntos."
     },
     "Act": {
       "vinculos": {
@@ -132,7 +132,7 @@
         "board": "Quadro de visibilidade",
         "current": "Cena atual"
       },
-      "diablo-tooltip": {
+      "arpg-item-tooltips": {
         "rarity": "Raridades",
         "sets": "Conjuntos"
       }

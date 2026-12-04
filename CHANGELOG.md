@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.1 — 2026-12-03
+- O módulo de tooltips de itens agora se chama **ARPG Item Tooltips** (ID `arpg-item-tooltips`, antes `diablo-tooltip`). O hub reconhece o novo ID.
+
 ## 1.2.0 — 2026-11-30
 - **Scene Player Visibility** entra no hub: cartão próprio, ação "Quadro de visibilidade" (só o mestre) fixada no grupo do Ateliê e "Cena atual" no cartão. O botão avulso do olho no grupo Tokens é recolhido.
 

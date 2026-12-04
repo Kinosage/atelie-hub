@@ -97,7 +97,7 @@
       "second-screen": "GM command panel, table TV output and player dashboard.",
       "gm-request-roll": "The GM asks one or more players for a check (skill, save, perception or ability); they roll through the system's own dialog.",
       "scene-player-visibility": "Choose which players see each scene: a board with every scene, player groups and a revealed-place card.",
-      "diablo-tooltip": "ARPG-style item tooltips: rarities, elements, auras and sets."
+      "arpg-item-tooltips": "ARPG-style item tooltips: rarities, elements, auras and sets."
     },
     "Act": {
       "vinculos": {
@@ -132,7 +132,7 @@
         "board": "Visibility board",
         "current": "Current scene"
       },
-      "diablo-tooltip": {
+      "arpg-item-tooltips": {
         "rarity": "Rarities",
         "sets": "Item sets"
       }

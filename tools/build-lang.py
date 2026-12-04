@@ -55,7 +55,7 @@ S = {
    "second-screen":("Painel do mestre, saída para a TV da mesa e painel do jogador.","GM command panel, table TV output and player dashboard."),
    "gm-request-roll":("O mestre pede um teste (perícia, resistência, percepção ou atributo) a um ou mais jogadores, que rolam pela tela do próprio sistema.","The GM asks one or more players for a check (skill, save, perception or ability); they roll through the system's own dialog."),
    "scene-player-visibility":("Escolha quais jogadores veem cada cena: quadro com todas as cenas, grupos de jogadores e um cartão de local revelado.","Choose which players see each scene: a board with every scene, player groups and a revealed-place card."),
-   "diablo-tooltip":("Dicas de itens no estilo ARPG: raridades, elementos, auras e conjuntos.","ARPG-style item tooltips: rarities, elements, auras and sets.")
+   "arpg-item-tooltips":("Dicas de itens no estilo ARPG: raridades, elementos, auras e conjuntos.","ARPG-style item tooltips: rarities, elements, auras and sets.")
  },
  "Act": {
    "vinculos": {"open":("Vínculos","Bonds"),"mine":("Meus vínculos","My bonds"),"map":("Mapa de relações","Relationship map"),"requests":("Pedidos","Requests"),"session":("Painel da sessão","Session panel"),"rules":("Regras de consideração","Regard rules")},
@@ -64,7 +64,7 @@ S = {
    "second-screen": {"panel":("Painel do mestre","GM panel"),"dashboard":("Painel do jogador","Player dashboard"),"curtain":("Cortina da TV","TV curtain"),"frame":("Mandar minha visão para a TV","Send my view to the TV")},
    "gm-request-roll": {"open":("Pedir teste","Request check")},
    "scene-player-visibility": {"board":("Quadro de visibilidade","Visibility board"),"current":("Cena atual","Current scene")},
-   "diablo-tooltip": {"rarity":("Raridades","Rarities"),"sets":("Conjuntos","Item sets")}
+   "arpg-item-tooltips": {"rarity":("Raridades","Rarities"),"sets":("Conjuntos","Item sets")}
  },
  "Sheet": {
    "vinculos": {"bonds":("Vínculos ligados","Linked bonds"),"mine":("Vínculos deste personagem","This character's bonds")},
