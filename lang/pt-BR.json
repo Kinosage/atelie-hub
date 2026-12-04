@@ -1,0 +1,150 @@
+{
+  "HUB": {
+    "Title": "Ateliê · Hub de módulos",
+    "Brand": "Ateliê",
+    "Open": "Abrir o Ateliê (hub de módulos)",
+    "Home": "Selecionar",
+    "Target": "Escolher alvos",
+    "Foreground": "Primeiro plano (sem efeito aqui)",
+    "Count": "{n} módulos ativos",
+    "Search": "Procurar módulo ou ação…",
+    "ShowMissing": "Mostrar módulos do Ateliê que não estão instalados",
+    "Manage": "Escolher quais cartões aparecem",
+    "UpdatedBanner": "{n} módulo(s) atualizado(s) desde a última vez: {names}.",
+    "MarkSeen": "Marcar como visto",
+    "Empty": "Nenhum módulo do Ateliê está ativo neste mundo.",
+    "GMOnly": "Só o mestre",
+    "Pin": "Fixar no grupo do Ateliê na barra da cena",
+    "Updated": "Novo",
+    "UpdatedFrom": "Atualizado: antes era a versão {from}. Clique para ver o que mudou.",
+    "Settings": "Configurações",
+    "Keys": "Atalhos",
+    "News": "Novidades",
+    "InactiveNote": "Instalado, mas desativado neste mundo. Ative em Gerenciar módulos.",
+    "MissingNote": "Não instalado.",
+    "ShowCard": "Mostrar este cartão",
+    "HideCard": "Esconder este cartão",
+    "Registered": "Registrado pelo próprio módulo",
+    "NoChangelog": "Este módulo não traz um CHANGELOG.md.",
+    "NoChanges": "Nada registrado no changelog.",
+    "Since": "Mudanças da versão {from} até a {to}:",
+    "Clash": "Mesma tecla de: {list}",
+    "ClashHint": "Dois atalhos na mesma tecla: só um deles funciona. Troque um deles em Configurar controles.",
+    "NoKey": "sem tecla",
+    "NoKeys": "Este módulo não tem atalhos de teclado.",
+    "EditKeys": "Configurar controles",
+    "Toast": "Ateliê: {n} módulo(s) atualizado(s): {names}. Veja o que mudou no hub (Shift+H).",
+    "State": {
+      "active": "Ativo",
+      "inactive": "Desativado",
+      "missing": "Não instalado"
+    },
+    "Tab": {
+      "news": "Novidades",
+      "keys": "Atalhos",
+      "about": "Sobre"
+    },
+    "About": {
+      "id": "Identificador",
+      "version": "Versão",
+      "authors": "Autoria",
+      "foundry": "Foundry",
+      "state": "Situação"
+    },
+    "Warn": {
+      "inactive": "{name} não está ativo.",
+      "failed": "{name}: não consegui abrir. Veja o console (F12)."
+    },
+    "Dock": {
+      "title": "Ateliê",
+      "titleOf": "Ateliê · {name}",
+      "button": "Ateliê",
+      "empty": "Nenhum módulo ativo tem algo para esta ficha.",
+      "none": "Nada por aqui ainda."
+    },
+    "Key": {
+      "open": "Abrir o Ateliê (hub de módulos)"
+    },
+    "Set": {
+      "controls": {
+        "name": "Botões na barra da cena",
+        "hint": "Onde ficam os botões dos módulos do Ateliê.",
+        "group": "Grupo próprio do Ateliê (com as ações fixadas)",
+        "tokens": "Um botão só, no grupo Tokens",
+        "none": "Nenhum (cada módulo põe o seu)"
+      },
+      "gather": {
+        "name": "Recolher os botões avulsos",
+        "hint": "Tira do grupo Tokens (e da ficha) os botões que cada módulo do Ateliê põe sozinho, já que eles ficam no hub."
+      },
+      "sheetDock": {
+        "name": "Botão do Ateliê na ficha",
+        "hint": "Um botão no topo da ficha do personagem abre uma bandeja com o que os módulos têm para ele (vínculos, pastas em que aparece…)."
+      },
+      "notifyUpdates": {
+        "name": "Avisar quando um módulo for atualizado",
+        "hint": "Ao entrar no mundo, mostra um aviso se algum módulo do Ateliê mudou de versão."
+      },
+      "closeOnRun": {
+        "name": "Fechar o hub ao abrir uma ação",
+        "hint": ""
+      }
+    },
+    "Blurb": {
+      "vinculos": "Laços entre personagens e NPCs: níveis, marcos, segredos e cenas de vínculo.",
+      "missoes": "Pastas de missão com dossiês, pistas, quadro de investigação e linha do tempo.",
+      "reinos": "Reinos, cidades, facções e guerras, com atlas de territórios e diplomacia.",
+      "second-screen": "Painel do mestre, saída para a TV da mesa e painel do jogador.",
+      "gm-request-roll": "O mestre pede um teste (perícia, resistência, percepção ou atributo) a um ou mais jogadores, que rolam pela tela do próprio sistema.",
+      "scene-player-visibility": "Escolha quais jogadores veem cada cena: quadro com todas as cenas, grupos de jogadores e um cartão de local revelado.",
+      "diablo-tooltip": "Dicas de itens no estilo ARPG: raridades, elementos, auras e conjuntos."
+    },
+    "Act": {
+      "vinculos": {
+        "open": "Vínculos",
+        "mine": "Meus vínculos",
+        "map": "Mapa de relações",
+        "requests": "Pedidos",
+        "session": "Painel da sessão",
+        "rules": "Regras de consideração"
+      },
+      "missoes": {
+        "open": "Arquivo",
+        "hand": "Minha letra",
+        "export": "Exportar todas",
+        "import": "Importar"
+      },
+      "reinos": {
+        "open": "Registro",
+        "atlas": "Atlas",
+        "diplomacy": "Diplomacia"
+      },
+      "second-screen": {
+        "panel": "Painel do mestre",
+        "dashboard": "Painel do jogador",
+        "curtain": "Cortina da TV",
+        "frame": "Mandar minha visão para a TV"
+      },
+      "gm-request-roll": {
+        "open": "Pedir teste"
+      },
+      "scene-player-visibility": {
+        "board": "Quadro de visibilidade",
+        "current": "Cena atual"
+      },
+      "diablo-tooltip": {
+        "rarity": "Raridades",
+        "sets": "Conjuntos"
+      }
+    },
+    "Sheet": {
+      "vinculos": {
+        "bonds": "Vínculos ligados",
+        "mine": "Vínculos deste personagem"
+      },
+      "missoes": {
+        "appears": "Aparece nas pastas"
+      }
+    }
+  }
+}

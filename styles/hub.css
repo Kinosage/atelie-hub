@@ -1,0 +1,290 @@
+/* Ateliê · hub de módulos
+   Visual: prancheta de desenho à noite. Papel azul-tinta quadriculado, bordas de latão,
+   cada módulo com a sua cor de marcação. */
+
+.atelie-hub {
+  --ah-ink: #0f1720;
+  --ah-ink-2: #16212d;
+  --ah-ink-3: #1d2a39;
+  --ah-line: rgba(173, 196, 222, 0.10);
+  --ah-line-2: rgba(173, 196, 222, 0.22);
+  --ah-text: #e4e9ef;
+  --ah-dim: #93a3b5;
+  --ah-brass: #d6b06a;
+  --ah-brass-2: #f1d595;
+  --ah-warn: #f0a35b;
+  --ah-ok: #6fcf97;
+  --ah-font: "Signika", "Segoe UI", system-ui, sans-serif;
+  --ah-display: "Modesto Condensed", "Signika", serif;
+  color: var(--ah-text);
+  font-family: var(--ah-font);
+}
+
+.atelie-hub.application {
+  background: var(--ah-ink);
+  border: 1px solid rgba(214, 176, 106, 0.45);
+  box-shadow: 0 0 0 1px #000, 0 18px 50px rgba(0, 0, 0, 0.6);
+}
+.atelie-hub .window-header {
+  background: linear-gradient(180deg, #1a2634, #121b26);
+  border-bottom: 1px solid rgba(214, 176, 106, 0.35);
+  color: var(--ah-brass-2);
+}
+.atelie-hub .window-content {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--ah-text);
+  background:
+    linear-gradient(var(--ah-line) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, var(--ah-line) 1px, transparent 1px) 0 0 / 24px 24px,
+    radial-gradient(1200px 500px at 20% -10%, #1f3247 0%, transparent 60%),
+    var(--ah-ink);
+}
+.atelie-hub :where(h1, h2, h3, h4, p, dt, dd, li, span, label, em, b, code) { color: inherit; }
+.atelie-hub .window-content button { font-family: var(--ah-font); }
+
+/* -------- cabeçalho -------- */
+.atelie-hub .ah-head {
+  display: flex; align-items: center; gap: 16px;
+  padding: 14px 18px 12px;
+  border-bottom: 1px solid var(--ah-line-2);
+  background: linear-gradient(180deg, rgba(15, 23, 32, 0.2), rgba(15, 23, 32, 0.85));
+}
+.atelie-hub .ah-brand { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+.atelie-hub .ah-sigil {
+  width: 44px; height: 44px; border-radius: 50%;
+  display: grid; place-items: center;
+  color: var(--ah-ink); font-size: 20px;
+  background: radial-gradient(circle at 35% 30%, var(--ah-brass-2), var(--ah-brass) 55%, #8d6a2d);
+  box-shadow: 0 0 0 3px rgba(214, 176, 106, 0.18), inset 0 -3px 6px rgba(0, 0, 0, 0.35);
+}
+.atelie-hub .ah-brand h1 {
+  margin: 0; border: 0; font-family: var(--ah-display);
+  font-size: 26px; letter-spacing: 0.06em; line-height: 1; color: var(--ah-brass-2);
+}
+.atelie-hub .ah-brand p { margin: 3px 0 0; font-size: 12px; color: var(--ah-dim); }
+.atelie-hub .ah-search {
+  flex: 1; display: flex; align-items: center; gap: 8px;
+  height: 34px; padding: 0 12px; border-radius: 17px;
+  background: rgba(0, 0, 0, 0.35); border: 1px solid var(--ah-line-2); color: var(--ah-dim);
+}
+.atelie-hub .ah-search input {
+  flex: 1; height: 100%; border: 0; background: transparent; color: var(--ah-text);
+  font-size: 14px; box-shadow: none; outline: none;
+}
+.atelie-hub .ah-search:focus-within { border-color: var(--ah-brass); }
+.atelie-hub .ah-head-tools { display: flex; gap: 6px; }
+.atelie-hub .ah-head-tools button {
+  width: 34px; height: 34px; padding: 0; border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04); border: 1px solid var(--ah-line-2); color: var(--ah-dim);
+}
+.atelie-hub .ah-head-tools button.on { color: var(--ah-ink); background: var(--ah-brass); border-color: var(--ah-brass); }
+
+/* -------- aviso de atualizações -------- */
+.atelie-hub .ah-banner {
+  display: flex; align-items: center; gap: 10px;
+  margin: 12px 18px 0; padding: 8px 12px; border-radius: 8px;
+  background: linear-gradient(90deg, rgba(214, 176, 106, 0.22), rgba(214, 176, 106, 0.06));
+  border: 1px solid rgba(214, 176, 106, 0.45); color: var(--ah-brass-2); font-size: 13px;
+}
+.atelie-hub .ah-banner span { flex: 1; }
+.atelie-hub .ah-banner button {
+  flex: 0 0 auto; width: auto; padding: 3px 10px; font-size: 12px; line-height: 1.4;
+  background: var(--ah-brass); color: var(--ah-ink); border: 0; border-radius: 12px;
+}
+
+/* -------- corpo -------- */
+.atelie-hub .ah-body { flex: 1; display: flex; min-height: 0; }
+.atelie-hub .ah-grid {
+  flex: 1; overflow-y: auto; padding: 16px 18px 20px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 14px; align-content: start; grid-auto-rows: max-content;
+}
+.atelie-hub .ah-body.with-detail .ah-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.atelie-hub .ah-empty { grid-column: 1 / -1; text-align: center; color: var(--ah-dim); padding: 60px 0; }
+.atelie-hub .ah-empty i { font-size: 40px; opacity: 0.5; }
+
+/* -------- cartão -------- */
+.atelie-hub .ah-card {
+  --ah-c: #8c7ae6; --ah-rgb: 140, 122, 230;
+  position: relative; display: flex; flex-direction: column;
+  border-radius: 12px; overflow: hidden;
+  background:
+    linear-gradient(160deg, rgba(var(--ah-rgb), 0.16), rgba(var(--ah-rgb), 0) 45%),
+    linear-gradient(180deg, var(--ah-ink-3), var(--ah-ink-2));
+  border: 1px solid rgba(var(--ah-rgb), 0.35);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  container-type: inline-size;
+}
+.atelie-hub .ah-card::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+  background: linear-gradient(90deg, var(--ah-c), rgba(var(--ah-rgb), 0.2));
+}
+.atelie-hub .ah-card:hover { transform: translateY(-2px); border-color: rgba(var(--ah-rgb), 0.7); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(var(--ah-rgb), 0.25); }
+.atelie-hub .ah-card.selected { border-color: var(--ah-c); box-shadow: 0 0 0 2px rgba(var(--ah-rgb), 0.45), 0 10px 26px rgba(0, 0, 0, 0.45); }
+.atelie-hub .ah-card.off { filter: saturate(0.25); opacity: 0.7; }
+.atelie-hub .ah-card.is-hidden { opacity: 0.4; }
+.atelie-hub .ah-card.filtered { display: none; }
+
+.atelie-hub .ah-card > header { display: flex; align-items: center; gap: 12px; padding: 14px 14px 6px; }
+.atelie-hub .ah-medal {
+  flex: 0 0 auto; width: 46px; height: 46px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 21px; color: #fff;
+  background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.35), transparent 45%), var(--ah-c);
+  box-shadow: 0 4px 12px rgba(var(--ah-rgb), 0.45), inset 0 -3px 0 rgba(0, 0, 0, 0.25);
+  transform: rotate(-4deg);
+}
+.atelie-hub .ah-name { flex: 1; min-width: 0; }
+.atelie-hub .ah-name h2 {
+  margin: 0; border: 0; font-size: 17px; font-weight: 600; line-height: 1.2;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff;
+}
+.atelie-hub .ah-meta { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 11px; }
+.atelie-hub .ah-ver {
+  padding: 1px 7px; border-radius: 9px; font-family: monospace; font-size: 11px;
+  background: rgba(0, 0, 0, 0.4); border: 1px solid var(--ah-line-2); color: var(--ah-dim);
+}
+.atelie-hub .ah-state { display: inline-flex; align-items: center; gap: 4px; color: var(--ah-dim); }
+.atelie-hub .ah-state.s-active { color: var(--ah-ok); }
+.atelie-hub .ah-state.s-inactive { color: var(--ah-warn); }
+.atelie-hub .ah-reg { color: var(--ah-brass); }
+.atelie-hub .ah-hide {
+  width: 30px; height: 30px; padding: 0; border-radius: 50%;
+  background: rgba(0, 0, 0, 0.3); border: 1px solid var(--ah-line-2); color: var(--ah-text);
+}
+.atelie-hub .ah-hide.on { color: var(--ah-warn); }
+
+.atelie-hub .ah-ribbon {
+  display: inline-flex; align-items: center; gap: 5px; width: auto; height: 18px; padding: 0 7px; margin-left: auto;
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1;
+  background: var(--ah-brass); color: var(--ah-ink); border: 0; border-radius: 9px;
+  box-shadow: 0 0 0 3px rgba(214, 176, 106, 0.2), 0 2px 6px rgba(0, 0, 0, 0.4); cursor: pointer;
+  animation: ah-glow 2.4s ease-in-out infinite;
+}
+@keyframes ah-glow { 50% { box-shadow: 0 0 0 5px rgba(214, 176, 106, 0.08), 0 2px 10px rgba(214, 176, 106, 0.5); } }
+
+.atelie-hub .ah-blurb { margin: 4px 14px 10px; font-size: 12.5px; line-height: 1.45; color: var(--ah-dim); min-height: 36px; }
+
+.atelie-hub .ah-acts { display: flex; flex-direction: column; gap: 5px; padding: 0 12px 12px; }
+.atelie-hub .ah-act { display: flex; gap: 4px; }
+.atelie-hub .ah-run {
+  flex: 1; display: flex; align-items: center; gap: 9px; justify-content: flex-start;
+  height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px; text-align: left;
+  background: rgba(var(--ah-rgb), 0.12); border: 1px solid rgba(var(--ah-rgb), 0.28); color: var(--ah-text);
+}
+.atelie-hub .ah-run i { width: 16px; text-align: center; color: var(--ah-c); filter: brightness(1.25); }
+.atelie-hub .ah-run span { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.atelie-hub .ah-run:hover:not([disabled]) { background: rgba(var(--ah-rgb), 0.28); border-color: var(--ah-c); box-shadow: none; }
+.atelie-hub .ah-gm {
+  font-style: normal; font-size: 9px; font-weight: 700; letter-spacing: 0.05em;
+  padding: 1px 5px; border-radius: 4px; background: rgba(0, 0, 0, 0.45); color: var(--ah-brass);
+}
+.atelie-hub .ah-pin {
+  flex: 0 0 32px; width: 32px; height: 32px; padding: 0; border-radius: 8px;
+  background: transparent; border: 1px dashed var(--ah-line-2); color: rgba(147, 163, 181, 0.45);
+}
+.atelie-hub .ah-pin.on { border-style: solid; border-color: rgba(214, 176, 106, 0.6); color: var(--ah-brass-2); background: rgba(214, 176, 106, 0.12); }
+.atelie-hub .ah-pin.on i { transform: rotate(-30deg); }
+
+.atelie-hub .ah-card > footer {
+  margin-top: auto; display: flex; border-top: 1px solid var(--ah-line-2); background: rgba(0, 0, 0, 0.25);
+}
+.atelie-hub .ah-card > footer button {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 5px;
+  height: 34px; padding: 0 4px; font-size: 11.5px; border: 0; border-radius: 0; white-space: nowrap;
+  background: transparent; color: var(--ah-dim);
+}
+.atelie-hub .ah-card > footer button + button { border-left: 1px solid var(--ah-line); }
+.atelie-hub .ah-card > footer button:hover:not([disabled]) { color: #fff; background: rgba(var(--ah-rgb), 0.15); box-shadow: none; }
+.atelie-hub .ah-card > footer button b { font-weight: 700; color: var(--ah-text); font-size: 10.5px; padding: 0 5px; border-radius: 7px; background: rgba(255, 255, 255, 0.08); }
+.atelie-hub .ah-card > footer button.warn, .atelie-hub .ah-card > footer button.warn i { color: var(--ah-warn); }
+.atelie-hub .ah-card > footer button[disabled] { opacity: 0.35; }
+.atelie-hub .ah-off-note { padding: 9px 14px; font-size: 11.5px; color: var(--ah-dim); font-style: italic; }
+
+/* -------- painel lateral -------- */
+.atelie-hub .ah-detail {
+  --ah-c: #8c7ae6; --ah-rgb: 140, 122, 230;
+  flex: 0 0 330px; display: flex; flex-direction: column; min-height: 0;
+  border-left: 1px solid rgba(var(--ah-rgb), 0.45);
+  background: linear-gradient(180deg, rgba(var(--ah-rgb), 0.14), rgba(15, 23, 32, 0.96) 140px), var(--ah-ink);
+  animation: ah-slide 0.18s ease-out;
+}
+@keyframes ah-slide { from { transform: translateX(24px); opacity: 0; } }
+.atelie-hub .ah-detail > header { display: flex; align-items: center; gap: 10px; padding: 14px 14px 8px; }
+.atelie-hub .ah-detail > header > i { font-size: 18px; color: var(--ah-c); filter: brightness(1.3); }
+.atelie-hub .ah-detail > header h2 { flex: 1; margin: 0; border: 0; font-size: 16px; color: #fff; }
+.atelie-hub .ah-x { width: 28px; height: 28px; padding: 0; background: transparent; border: 0; color: var(--ah-dim); }
+.atelie-hub .ah-detail nav { display: flex; gap: 4px; padding: 0 12px 10px; border-bottom: 1px solid var(--ah-line-2); }
+.atelie-hub .ah-detail nav button {
+  flex: 1; height: 28px; font-size: 12px; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04); border: 1px solid var(--ah-line-2); color: var(--ah-dim);
+}
+.atelie-hub .ah-detail nav button.on { background: var(--ah-c); border-color: var(--ah-c); color: #fff; }
+.atelie-hub .ah-detail-body { flex: 1; overflow-y: auto; padding: 12px 14px 18px; font-size: 13px; line-height: 1.5; }
+.atelie-hub .ah-muted { color: var(--ah-dim); font-style: italic; }
+.atelie-hub .ah-since { color: var(--ah-brass-2); font-weight: 600; margin: 0 0 8px; }
+.atelie-hub .ah-ver-block { position: relative; padding: 0 0 10px 16px; margin: 0 0 6px 4px; border-left: 2px solid var(--ah-line-2); }
+.atelie-hub .ah-ver-block::before {
+  content: ""; position: absolute; left: -6px; top: 4px; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--ah-ink); border: 2px solid var(--ah-dim);
+}
+.atelie-hub .ah-ver-block.current::before { border-color: var(--ah-c); background: var(--ah-c); }
+.atelie-hub .ah-ver-block h3 { margin: 0 0 4px; border: 0; font-size: 13.5px; color: #fff; }
+.atelie-hub .ah-ver-block ul { margin: 0; padding-left: 16px; }
+.atelie-hub .ah-ver-block li { margin: 0 0 4px; color: #c9d3de; }
+.atelie-hub .ah-ver-block p { margin: 0 0 6px; color: #c9d3de; }
+.atelie-hub .ah-detail code { font-size: 11.5px; padding: 0 4px; border-radius: 3px; background: rgba(0, 0, 0, 0.45); border: 0; color: var(--ah-brass-2); }
+.atelie-hub .ah-seen {
+  display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px;
+  height: 32px; border-radius: 8px; background: rgba(var(--ah-rgb), 0.22); border: 1px solid var(--ah-c); color: #fff;
+}
+.atelie-hub .ah-keys { list-style: none; margin: 0; padding: 0; }
+.atelie-hub .ah-keys li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--ah-line); }
+.atelie-hub .ah-combos { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.atelie-hub kbd {
+  display: inline-block; padding: 1px 7px; border-radius: 5px; font-size: 11.5px; font-family: monospace;
+  background: #0a1017; border: 1px solid var(--ah-line-2); border-bottom-width: 3px; color: var(--ah-text);
+}
+.atelie-hub kbd.clash { border-color: var(--ah-warn); color: var(--ah-warn); }
+.atelie-hub .ah-warn { display: flex; gap: 8px; margin: 10px 0 0; padding: 8px 10px; border-radius: 6px; background: rgba(240, 163, 91, 0.12); color: var(--ah-warn); font-size: 12px; }
+.atelie-hub .ah-about { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 10px; }
+.atelie-hub .ah-about dt { color: var(--ah-dim); font-weight: 400; }
+.atelie-hub .ah-about dd { margin: 0; color: var(--ah-text); }
+.atelie-hub .ah-desc { color: #c9d3de; }
+
+/* -------- bandeja da ficha -------- */
+.atelie-dock .window-content { padding: 10px 12px 12px; gap: 10px; overflow-y: auto; max-height: 70vh; }
+.atelie-dock .ah-dock-group {
+  --ah-c: #8c7ae6; --ah-rgb: 140, 122, 230;
+  padding: 8px 10px 10px; border-radius: 10px;
+  background: linear-gradient(160deg, rgba(var(--ah-rgb), 0.16), transparent 60%), var(--ah-ink-2);
+  border: 1px solid rgba(var(--ah-rgb), 0.35);
+}
+.atelie-dock h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; border: 0; font-size: 14px; color: #fff; }
+.atelie-dock h3 i { color: var(--ah-c); filter: brightness(1.3); }
+.atelie-dock h4 { margin: 8px 0 4px; border: 0; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ah-dim); }
+.atelie-dock h4 b { padding: 0 5px; border-radius: 7px; background: rgba(255, 255, 255, 0.08); color: var(--ah-text); }
+.atelie-dock .ah-dock-item {
+  display: flex; align-items: center; gap: 8px; width: 100%; height: 30px; margin: 0 0 4px; padding: 0 9px;
+  font-size: 12.5px; text-align: left; border-radius: 7px;
+  background: rgba(var(--ah-rgb), 0.1); border: 1px solid rgba(var(--ah-rgb), 0.25); color: var(--ah-text);
+}
+.atelie-dock .ah-dock-item:hover { background: rgba(var(--ah-rgb), 0.26); border-color: var(--ah-c); box-shadow: none; }
+.atelie-dock .ah-dock-item i { width: 14px; text-align: center; color: var(--ah-c); filter: brightness(1.25); }
+.atelie-dock .ah-dock-item span { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.atelie-dock .ah-dock-item em { font-size: 10.5px; color: var(--ah-dim); }
+.atelie-dock .ah-dock-item b { padding: 0 6px; border-radius: 8px; background: var(--ah-c); color: #fff; font-size: 10.5px; }
+.atelie-dock .ah-dock-empty { margin: 6px 0; }
+
+/* botão na barra da cena: marca o grupo com a cor de latão */
+#scene-controls [data-control="atelie-hub"] i,
+#scene-controls-layers [data-control="atelie-hub"] i { color: #d6b06a; }
+
+/* cartão estreito: rodapé só com ícones (o texto fica na dica) */
+@container (max-width: 330px) {
+  .atelie-hub .ah-card > footer button span { display: none; }
+  .atelie-hub .ah-card > footer button { font-size: 13px; }
+}

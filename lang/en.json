@@ -1,0 +1,150 @@
+{
+  "HUB": {
+    "Title": "Atelier · Module hub",
+    "Brand": "Atelier",
+    "Open": "Open the Atelier (module hub)",
+    "Home": "Select",
+    "Target": "Select targets",
+    "Foreground": "Foreground (no effect here)",
+    "Count": "{n} active modules",
+    "Search": "Search module or action…",
+    "ShowMissing": "Show Atelier modules that are not installed",
+    "Manage": "Choose which cards are shown",
+    "UpdatedBanner": "{n} module(s) updated since last time: {names}.",
+    "MarkSeen": "Mark as seen",
+    "Empty": "No Atelier module is active in this world.",
+    "GMOnly": "GM only",
+    "Pin": "Pin to the Atelier group in the scene controls",
+    "Updated": "New",
+    "UpdatedFrom": "Updated: it was version {from}. Click to see what changed.",
+    "Settings": "Settings",
+    "Keys": "Shortcuts",
+    "News": "What's new",
+    "InactiveNote": "Installed but disabled in this world. Enable it in Manage Modules.",
+    "MissingNote": "Not installed.",
+    "ShowCard": "Show this card",
+    "HideCard": "Hide this card",
+    "Registered": "Registered by the module itself",
+    "NoChangelog": "This module ships no CHANGELOG.md.",
+    "NoChanges": "Nothing in the changelog.",
+    "Since": "Changes from {from} to {to}:",
+    "Clash": "Same key as: {list}",
+    "ClashHint": "Two shortcuts on the same key: only one of them works. Change one in Configure Controls.",
+    "NoKey": "no key",
+    "NoKeys": "This module has no keyboard shortcuts.",
+    "EditKeys": "Configure Controls",
+    "Toast": "Atelier: {n} module(s) updated: {names}. See what's new in the hub (Shift+H).",
+    "State": {
+      "active": "Active",
+      "inactive": "Disabled",
+      "missing": "Not installed"
+    },
+    "Tab": {
+      "news": "What's new",
+      "keys": "Shortcuts",
+      "about": "About"
+    },
+    "About": {
+      "id": "Id",
+      "version": "Version",
+      "authors": "Authors",
+      "foundry": "Foundry",
+      "state": "Status"
+    },
+    "Warn": {
+      "inactive": "{name} is not active.",
+      "failed": "{name}: could not open it. See the console (F12)."
+    },
+    "Dock": {
+      "title": "Atelier",
+      "titleOf": "Atelier · {name}",
+      "button": "Atelier",
+      "empty": "No active module has anything for this sheet.",
+      "none": "Nothing here yet."
+    },
+    "Key": {
+      "open": "Open the Atelier (module hub)"
+    },
+    "Set": {
+      "controls": {
+        "name": "Scene control buttons",
+        "hint": "Where the Atelier module buttons go.",
+        "group": "Own Atelier group (with pinned actions)",
+        "tokens": "A single button in the Tokens group",
+        "none": "None (each module adds its own)"
+      },
+      "gather": {
+        "name": "Gather the separate buttons",
+        "hint": "Removes from the Tokens group (and the sheet) the buttons each Atelier module adds on its own, since they live in the hub."
+      },
+      "sheetDock": {
+        "name": "Atelier button on sheets",
+        "hint": "A button on the actor sheet header opens a tray with what the modules have for that character (bonds, case files they appear in…)."
+      },
+      "notifyUpdates": {
+        "name": "Notify when a module is updated",
+        "hint": "On load, shows a notice if any Atelier module changed version."
+      },
+      "closeOnRun": {
+        "name": "Close the hub after running an action",
+        "hint": ""
+      }
+    },
+    "Blurb": {
+      "vinculos": "Bonds between characters and NPCs: levels, milestones, secrets and bond scenes.",
+      "missoes": "Mission folders with dossiers, clues, investigation board and timeline.",
+      "reinos": "Realms, cities, factions and wars, with a territory atlas and diplomacy.",
+      "second-screen": "GM command panel, table TV output and player dashboard.",
+      "gm-request-roll": "The GM asks one or more players for a check (skill, save, perception or ability); they roll through the system's own dialog.",
+      "scene-player-visibility": "Choose which players see each scene: a board with every scene, player groups and a revealed-place card.",
+      "diablo-tooltip": "ARPG-style item tooltips: rarities, elements, auras and sets."
+    },
+    "Act": {
+      "vinculos": {
+        "open": "Bonds",
+        "mine": "My bonds",
+        "map": "Relationship map",
+        "requests": "Requests",
+        "session": "Session panel",
+        "rules": "Regard rules"
+      },
+      "missoes": {
+        "open": "Archive",
+        "hand": "My handwriting",
+        "export": "Export all",
+        "import": "Import"
+      },
+      "reinos": {
+        "open": "Registry",
+        "atlas": "Atlas",
+        "diplomacy": "Diplomacy"
+      },
+      "second-screen": {
+        "panel": "GM panel",
+        "dashboard": "Player dashboard",
+        "curtain": "TV curtain",
+        "frame": "Send my view to the TV"
+      },
+      "gm-request-roll": {
+        "open": "Request check"
+      },
+      "scene-player-visibility": {
+        "board": "Visibility board",
+        "current": "Current scene"
+      },
+      "diablo-tooltip": {
+        "rarity": "Rarities",
+        "sets": "Item sets"
+      }
+    },
+    "Sheet": {
+      "vinculos": {
+        "bonds": "Linked bonds",
+        "mine": "This character's bonds"
+      },
+      "missoes": {
+        "appears": "Appears in case files"
+      }
+    }
+  }
+}
